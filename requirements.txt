@@ -1,0 +1,6 @@
+kivy[full]==2.3.0
+kivymd==1.2.0
+pygame==2.5.2
+mutagen==1.47.0
+yt-dlp>=2024.1.0
+plyer==2.1.0

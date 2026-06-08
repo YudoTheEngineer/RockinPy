@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Android Database
+data/*.db
+
+# Build APK
+.buildozer/
+bin/
+
+# VS Code Settings
+.vscode/
+
+# OS Files
+Thumbs.db
+.DS_Store
